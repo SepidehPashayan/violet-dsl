@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🟣 Violet (`violet-lang`)
+# 🟣 Violet (`violet-dsl`)
 
 **A lightweight, zero-dependency Domain-Specific Language (DSL) & tree-walk interpreter for modeling atomic database transactions, savepoints, and state constraints.**
 
