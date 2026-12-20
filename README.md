@@ -6,7 +6,6 @@
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Zero-00C853?style=for-the-badge)](https://docs.python.org/3/library/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-7C4DFF?style=for-the-badge)](LICENSE)
 [![File Extension](https://img.shields.io/badge/Extension-.vit-9C27B0?style=for-the-badge)](#)
 
 [Overview](#-overview) •
