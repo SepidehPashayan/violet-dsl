@@ -1,0 +1,26 @@
+FUNCTION calculate_bonus(amount: NUMBER) {
+    RETURN amount * 0.1;
+}
+
+LET transfer_amt: NUMBER = 300;
+LET bonus: NUMBER = calculate_bonus(transfer_amt);
+
+BEGIN_TX "bank_transfer";
+    READ "ali" INTO ali_balance;
+    READ "sara" INTO sara_balance;
+
+    IF (ali_balance >= transfer_amt) {
+        WRITE "ali" = ali_balance - transfer_amt;
+        WRITE "sara" = sara_balance + transfer_amt + bonus;
+        SAVEPOINT "transfer_done";
+
+        // Simulate a failed extra deduction and rollback to savepoint
+        WRITE "ali" = 10;
+        ROLLBACK_TX("transfer_done");
+
+        COMMIT_TX;
+        PRINT("Transfer and bonus committed.");
+    } ELSE {
+        ROLLBACK_TX;
+        PRINT("Insufficient balance.");
+    }

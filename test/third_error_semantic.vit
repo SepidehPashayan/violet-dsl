@@ -1,0 +1,2 @@
+LET total: NUMBER = "hello";
+PRINT(total);

@@ -1,0 +1,11 @@
+LET step: NUMBER = 50;
+
+BEGIN_TX "installment_payment";
+    REPEAT (3) {
+        READ "ali" INTO current_ali;
+        READ "sara" INTO current_sara;
+        WRITE "ali" = current_ali - step;
+        WRITE "sara" = current_sara + step;
+    }
+    COMMIT_TX;
+    PRINT("3 installments completed.");

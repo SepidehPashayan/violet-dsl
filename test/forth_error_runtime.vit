@@ -1,0 +1,2 @@
+// Attempting WRITE without BEGIN_TX
+WRITE "ali" = 500;

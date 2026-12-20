@@ -1,0 +1,2 @@
+LET price: NUMBER = 100 @ 5;
+PRINT(price);
